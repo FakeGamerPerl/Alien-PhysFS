@@ -29,6 +29,14 @@ package Alien::PhysFS v0.0.1 {
             }
             elsif ( $arch =~ /\bi[3-6]86\b|(?:^|-)x86(?:-|$)/i ) { $opts{arch} = 'x86' }
             $opts{plat} = 'windows' if $win;
+
+            # NetBSD 10 changed getmntinfo() to take struct statvfs**, but the pinned
+            # PhysicsFS 3.3.0 source still uses struct statfs in its BSD CD-ROM probe.
+            # Disable only that probe there; the rest of the library is unaffected and
+            # getCdRomDirs() simply reports no drives, which is already the truth on
+            # a headless runner. The value keeps its Lua quotes because xmake parses
+            # --configs as a Lua table; an unquoted -D... is read as negation.
+            $opts{configs} = { cflags => q{'-DPHYSFS_NO_CDROM_SUPPORT'} } if $^O eq 'netbsd';
             return %opts;
         }
     }

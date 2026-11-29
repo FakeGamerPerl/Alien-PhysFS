@@ -76,9 +76,18 @@
    },
    "release_status" : "stable",
    "resources" : {
+      "bugtracker" : {
+         "web" : "https://github.com/FakeGamerPerl/Game-PhysFS/issues"
+      },
+      "homepage" : "https://github.com/FakeGamerPerl/Game-PhysFS",
       "license" : [
          "http://www.perlfoundation.org/artistic_license_2_0"
-      ]
+      ],
+      "repository" : {
+         "type" : "git",
+         "url" : "git://github.com/FakeGamerPerl/Game-PhysFS.git",
+         "web" : "https://github.com/FakeGamerPerl/Game-PhysFS"
+      }
    },
    "version" : "v0.0.1",
    "x_ignore" : [

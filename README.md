@@ -530,7 +530,7 @@ failure.
 
 # AUTHOR
 
-Sanko Robinson - &lt;https://github.com/sanko/>
+Sanko Robinson - [https://github.com/sanko/](https://github.com/sanko/)
 
 # LICENSE
 

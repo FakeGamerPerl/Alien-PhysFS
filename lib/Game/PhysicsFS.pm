@@ -759,7 +759,7 @@ L<Affix>, L<Alien::PhysFS>, L<https://icculus.org/physfs/>, L<https://icculus.or
 
 =head1 AUTHOR
 
-Sanko Robinson - E<lt>https://github.com/sanko/E<gt>
+Sanko Robinson - L<https://github.com/sanko/>
 
 =head1 LICENSE
 

@@ -44,7 +44,10 @@ requires:
   File::ShareDir: '1.00'
   perl: v5.40.0
 resources:
+  bugtracker: https://github.com/FakeGamerPerl/Game-PhysFS/issues
+  homepage: https://github.com/FakeGamerPerl/Game-PhysFS
   license: http://www.perlfoundation.org/artistic_license_2_0
+  repository: git://github.com/FakeGamerPerl/Game-PhysFS.git
 version: v0.0.1
 x_ignore:
   - .tidyallrc
